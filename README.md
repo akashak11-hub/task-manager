@@ -30,3 +30,10 @@ Compile the application with:
 
 ```bash
 g++ -std=c++17 src/main.cpp -o task-manager
+
+## Run
+
+After building the application, run it with:
+
+```bash
+./task-manager
