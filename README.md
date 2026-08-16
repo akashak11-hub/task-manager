@@ -66,3 +66,7 @@ The application includes basic username and password validation for authenticati
 ## Maintenance
 
 The project is maintained using Git feature branches and focused commits.
+
+## Notification Preferences
+
+Users can enable or disable task notifications from their account settings.
