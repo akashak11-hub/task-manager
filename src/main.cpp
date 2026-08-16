@@ -7,16 +7,31 @@ int main() {
 
     std::cout << "=== Task Manager ===\n";
 
-    std::string task;
-    std::cout << "Enter a task: ";
-    std::getline(std::cin, task);
+    int taskCount;
+    std::cout << "How many tasks do you want to add? ";
+    std::cin >> taskCount;
+    std::cin.ignore();
 
-    if (task.empty()) {
-        std::cout << "Task cannot be empty.\n";
+    if (taskCount <= 0) {
+        std::cout << "Number of tasks must be positive.\n";
         return 1;
     }
 
-    taskList.addTask(task);
+    for (int i = 0; i < taskCount; ++i) {
+        std::string task;
+
+        std::cout << "Enter task " << i + 1 << ": ";
+        std::getline(std::cin, task);
+
+        if (task.empty()) {
+            std::cout << "Task cannot be empty. Try again.\n";
+            --i;
+            continue;
+        }
+
+        taskList.addTask(task);
+    }
+
     taskList.displayTasks();
 
     return 0;
