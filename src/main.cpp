@@ -48,5 +48,9 @@ int main() {
 
     taskList.displayTasks();
 
+    std::cout << "=== Task Manager ===\n";
+
+    std::cout << "=== Task Manager ===\n";
+
     return 0;
 }
