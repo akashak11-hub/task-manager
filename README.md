@@ -70,3 +70,7 @@ The project is maintained using Git feature branches and focused commits.
 ## Notification Preferences
 
 Users can enable or disable task notifications from their account settings.
+
+## Maintenance
+
+The project uses feature branches for organized development and testing.
