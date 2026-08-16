@@ -1,7 +1,10 @@
 #include <iostream>
 #include <string>
+#include "task_list.h"
 
 int main() {
+    TaskList taskList;
+
     std::cout << "=== Task Manager ===\n";
 
     std::string task;
@@ -13,7 +16,8 @@ int main() {
         return 1;
     }
 
-    std::cout << "Task added: " << task << "\n";
+    taskList.addTask(task);
+    taskList.displayTasks();
 
     return 0;
 }
