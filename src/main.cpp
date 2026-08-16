@@ -34,5 +34,19 @@ int main() {
 
     taskList.displayTasks();
 
+    int completedTask;
+    std::cout << "\nEnter task number to mark as completed (0 to skip): ";
+    std::cin >> completedTask;
+
+    if (completedTask > 0) {
+        if (taskList.completeTask(completedTask - 1)) {
+            std::cout << "Task marked as completed.\n";
+        } else {
+            std::cout << "Invalid task number.\n";
+        }
+    }
+
+    taskList.displayTasks();
+
     return 0;
 }
