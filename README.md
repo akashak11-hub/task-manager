@@ -73,4 +73,4 @@ Users can enable or disable task notifications from their account settings.
 
 ## Maintenance
 
-The project uses focused commits and regular Git history reviews.
+The project uses feature branches for organized development and testing.
