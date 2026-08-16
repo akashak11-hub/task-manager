@@ -55,20 +55,11 @@ Build the application first:
 ```bash
 g++ -std=c++17 src/main.cpp -o task-manager
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 ## Settings
 
 Users can configure whether task notifications are enabled.
-=======
 
 ## Login
 
 The application includes basic username and password validation for authentication.
 
->>>>>>> feature/login
-=======
-## Profile
-
-The profile feature provides basic profile information for a username.
->>>>>>> feature/profile
