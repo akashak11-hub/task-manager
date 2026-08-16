@@ -7,3 +7,11 @@ A simple command-line task manager written in C++.
 - Accept a task from the user
 - Validate that the task is not empty
 - Display the added task
+
+## Prerequisites
+
+Before building the project, make sure you have:
+
+- A C++ compiler such as `g++` or `clang++`
+- Git for version control
+- A terminal or command-line environment
