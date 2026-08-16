@@ -6,11 +6,17 @@
 
 class TaskList {
 private:
-    std::vector<std::string> tasks;
+    struct Task {
+        std::string name;
+        bool completed;
+    };
+
+    std::vector<Task> tasks;
 
 public:
     void addTask(const std::string& task);
     void displayTasks() const;
+    bool completeTask(size_t index);
 };
 
 #endif
