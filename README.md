@@ -63,3 +63,6 @@ Users can configure whether task notifications are enabled.
 
 The application includes basic username and password validation for authentication.
 
+## Maintenance
+
+The project is maintained using Git feature branches and focused commits.
