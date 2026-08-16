@@ -47,3 +47,10 @@ Imagine another developer downloads your project. They should be able to look at
 That's exactly what this section provides.
 
 ---
+
+## Usage
+
+Build the application first:
+
+```bash
+g++ -std=c++17 src/main.cpp -o task-manager
