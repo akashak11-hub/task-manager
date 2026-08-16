@@ -23,3 +23,10 @@ Clone the repository and enter the project directory:
 ```bash
 git clone <repository-url>
 cd task-manager
+
+## Build
+
+Compile the application with:
+
+```bash
+g++ -std=c++17 src/main.cpp -o task-manager
