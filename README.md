@@ -55,3 +55,6 @@ Build the application first:
 ```bash
 g++ -std=c++17 src/main.cpp -o task-manager
 
+## Settings
+
+Users can configure whether task notifications are enabled.
