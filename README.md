@@ -37,3 +37,13 @@ After building the application, run it with:
 
 ```bash
 ./task-manager
+
+### Why are we documenting this?
+
+Imagine another developer downloads your project. They should be able to look at the README and immediately understand:
+
+> "Where is the code? Where are the tests? Where is the documentation?"
+
+That's exactly what this section provides.
+
+---
