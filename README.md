@@ -15,3 +15,11 @@ Before building the project, make sure you have:
 - A C++ compiler such as `g++` or `clang++`
 - Git for version control
 - A terminal or command-line environment
+
+## Installation
+
+Clone the repository and enter the project directory:
+
+```bash
+git clone <repository-url>
+cd task-manager
